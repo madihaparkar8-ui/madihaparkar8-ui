@@ -1,110 +1,109 @@
+
 # Madiha Parkar
 
-\<p align="center">   \<strong>COMPUTER ENGINEERING · ARTIFICIAL INTELLIGENCE & MACHINE LEARNING\</strong> \</p>
+### COMPUTER ENGINEERING | ARTIFICIAL INTELLIGENCE & MACHINE LEARNING
 
-\<h3 align="center">Building ideas into intelligent systems.\</h3>
+**Building ideas into intelligent systems.**
 
-\<p align="center">   Exploring the intersection of software engineering, artificial intelligence and real-world problem solving. \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-Learning-3776AB?style=flat-square\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-Learning-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/C++-Learning-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-Learning-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI%20%26%20ML-Exploring-8B5CF6?style=flat-square](https://img.shields.io/badge/AI%20%26%20ML-Exploring-8B5CF6?style=flat-square)" /> \</p>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madiha-parkar-146b43412/)
+[![GitHub](https://img.shields.io/badge/GITHUB-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madihaparkar8-ui)
 
 ---
 
 ## 01 / About Me
 
-I'm a Computer Engineering student specializing in Artificial Intelligence and Machine Learning.
+I am a Computer Engineering student specializing in Artificial Intelligence and Machine Learning at M.H. Saboo Siddik College of Engineering, Mumbai.
 
-I'm interested in developing practical software, exploring intelligent systems and understanding how technology can address real-world challenges.
+I am interested in building intelligent software systems and exploring how artificial intelligence, computer vision and software engineering can solve practical problems.
 
-My approach is simple: learn the fundamentals, experiment with ideas, build working solutions and improve through feedback.
+My focus is on strengthening programming fundamentals, understanding emerging technologies and transforming ideas into functional applications.
 
-- 🎓 Computer Engineering — AI & ML
-- 💻 Strengthening programming and problem-solving fundamentals
-- 🤖 Exploring Machine Learning and Computer Vision
-- ☕ Learning Java and full-stack development
-- 🔬 Interested in applied research and engineering innovation
+## 02 / Focus Areas
 
----
+- **Programming:** Python, Java, C++ and SQL.
+- **Artificial Intelligence:** Machine Learning fundamentals and intelligent applications.
+- **Computer Vision:** Image processing, object detection and video analytics.
+- **Software Development:** Full-stack development, APIs and databases.
+- **Applied Research:** Technical experimentation and engineering problem-solving.
+- **Innovation:** Technology applications in transportation, finance and sustainability.
 
-## 02 / Areas of Exploration
+## 03 / Technical Toolkit
 
-| Domain                | Current focus                                |
-| :-------------------- | :------------------------------------------- |
-| Programming           | Python, Java, C++, SQL                       |
-| Web Development       | HTML, CSS, JavaScript                        |
-| AI & Machine Learning | ML fundamentals, NumPy, Pandas, Scikit-learn |
-| Computer Vision       | OpenCV, object detection, video analytics    |
-| Development Tools     | Git, GitHub, VS Code, Google Colab           |
-| Problem Solving       | Data Structures & Algorithms                 |
+| Category | Technologies |
+|---|---|
+| Programming | Python, Java, C++, SQL |
+| Web Development | HTML, CSS, JavaScript |
+| Backend | Java, Spring Boot |
+| Frontend | React |
+| AI / ML | NumPy, Pandas, Scikit-learn |
+| Computer Vision | OpenCV, YOLO |
+| Tools | Git, GitHub, VS Code, Google Colab |
 
-*These represent my learning areas, not a claim of professional proficiency.*
+*These include technologies I am learning and exploring.*
 
----
+## 04 / Selected Projects
 
-## 03 / Selected Projects
-
-Projects I'm exploring and developing into functional software.
-
-### 01. SAMVED — Smart Traffic & Parking Intelligence
+### SAMVED — Smart Traffic & Parking Intelligence
 
 **Domain:** Computer Vision · Intelligent Transportation
 
-Exploring how computer vision can support vehicle detection, traffic analysis and parking management.
+Exploring computer vision for vehicle detection, traffic monitoring and parking analysis.
 
-**Planned technology:** Python · OpenCV · YOLO
+**Technology direction:** Python · OpenCV · YOLO
 
-**Current stage:** Development planned; implementation and evaluation to be documented.
+**Status:** Initial experimentation and development.
 
-### 02. FinGuard AI — Financial Risk Awareness
+### FinGuard AI — Financial Risk Awareness
 
 **Domain:** Full-Stack Development · Financial Technology
 
-An application concept focused on helping users understand financial risks through an interactive software experience.
+A financial risk awareness application exploring interactive risk assessment and user-focused software design.
 
-**Technology direction:** Java · Spring Boot · React · MySQL
+**Technology:** React · Java · Spring Boot · MySQL
 
-**Current stage:** Existing project work to be reviewed and documented.
+**Status:** Existing implementation being reviewed and developed further.
 
-### 03. RedGuide AI — Career Companion
+### RedGuide AI — Career Companion
 
 **Domain:** Artificial Intelligence · Career Technology
 
-An AI-powered career companion concept designed to help students explore career pathways and make informed development decisions.
+An AI-powered career companion concept designed to help students explore career pathways and learning opportunities.
 
-**Current stage:** Concept and prototype work.
+**Status:** Concept and prototype work.
 
-### 04. TideLoop — Sustainable Material Tracking
+### TideLoop — Sustainable Material Tracking
 
 **Domain:** Sustainability · Digital Platforms
 
-Exploring a digital material-tracking approach to support more transparent and circular material workflows.
+Exploring digital material tracking and circular-economy workflows.
 
-**Current stage:** Concept development.
+**Status:** Concept development.
+
+## 05 / Current Learning
+
+- [ ] Strengthening Python, Java and C++.
+- [ ] Practising Data Structures and Algorithms.
+- [ ] Learning Machine Learning workflows.
+- [ ] Exploring Computer Vision.
+- [ ] Building complete full-stack applications.
+- [ ] Improving Git and GitHub workflows.
+- [ ] Documenting practical engineering projects.
+
+## 06 / Research Interests
+
+- Applied Artificial Intelligence
+- Computer Vision
+- Machine Learning Applications
+- Intelligent Transportation Systems
+- AI-powered Software Systems
+- Sustainable Technology
+
+## 07 / Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Madiha_Parkar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/madiha-parkar-146b43412/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-madihaparkar8--ui-181717?style=for-the-badge&logo=github)](https://github.com/madihaparkar8-ui)
 
 ---
 
-## 04 / Current Learning Roadmap
-
-- [ ] Strengthen Python and Java fundamentals
-- [ ] Improve C++ and Data Structures & Algorithms
-- [ ] Build complete applications from scratch
-- [ ] Learn practical Machine Learning workflows
-- [ ] Develop and evaluate a Computer Vision project
-- [ ] Improve Git, GitHub and collaborative development
-- [ ] Document projects with demonstrations and technical explanations
-
----
-
-## 05 / My Development Philosophy
-
-> Don't just learn a technology. Understand it, experiment with it, and build something meaningful with it.
-
-I value curiosity, consistency, honest experimentation and continuous improvement.
-
----
-
-## 06 / Connect
-
-\<p align="center">   \<a href="[https://github.com/madihaparkar8-ui](https://github.com/madihaparkar8-ui)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
-
-\<p align="center">   \<i>Learning deeply. Building practically. Engineering with purpose.\</i> \</p>
+*Understanding the fundamentals. Exploring the possibilities. Building the solutions.*
