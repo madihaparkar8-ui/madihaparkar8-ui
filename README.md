@@ -1,109 +1,197 @@
 
+
 # Madiha Parkar
 
-### COMPUTER ENGINEERING | ARTIFICIAL INTELLIGENCE & MACHINE LEARNING
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-MADIHA_PARKAR-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madiha-parkar-146b43412/)
+[![GitHub](https://img.shields.io/badge/GITHUB-madihaparkar8--ui-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madihaparkar8-ui)
 
-**Building ideas into intelligent systems.**
+**Computer Engineering | Artificial Intelligence & Machine Learning | Software Development**
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madiha-parkar-146b43412/)
-[![GitHub](https://img.shields.io/badge/GITHUB-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madihaparkar8-ui)
+I am a Computer Engineering student specializing in Artificial Intelligence and Machine Learning at M.H. Saboo Siddik College of Engineering, University of Mumbai.
+
+My interests lie at the intersection of artificial intelligence, computer vision, software engineering and applied research. I enjoy exploring how computational methods can address practical challenges, from intelligent transportation and financial risk awareness to career technology and sustainable systems.
+
+I am currently strengthening my programming and engineering fundamentals while developing the ability to take projects from an initial problem statement through implementation, testing and documentation.
+
+My approach to engineering is to understand the underlying concepts, experiment with different approaches, evaluate results and build solutions that can be tested in real-world conditions.
 
 ---
 
-## 01 / About Me
+## Focus Areas
 
-I am a Computer Engineering student specializing in Artificial Intelligence and Machine Learning at M.H. Saboo Siddik College of Engineering, Mumbai.
+- **Artificial Intelligence & Machine Learning:** Exploring machine learning fundamentals, intelligent applications, data processing and practical AI workflows.
+- **Computer Vision:** Interested in object detection, image and video analytics, OpenCV-based processing and intelligent monitoring systems.
+- **Software Engineering:** Building programming foundations and learning to design, implement and maintain complete software applications.
+- **Full-Stack Development:** Exploring frontend interfaces, backend architecture, REST APIs, authentication and database integration.
+- **Applied Research:** Interested in experimental problem-solving, technical evaluation and translating research ideas into practical implementations.
+- **Engineering for Social Impact:** Exploring applications in intelligent transportation, financial awareness, disaster management and sustainability.
 
-I am interested in building intelligent software systems and exploring how artificial intelligence, computer vision and software engineering can solve practical problems.
+## Technical Toolkit
 
-My focus is on strengthening programming fundamentals, understanding emerging technologies and transforming ideas into functional applications.
-
-## 02 / Focus Areas
-
-- **Programming:** Python, Java, C++ and SQL.
-- **Artificial Intelligence:** Machine Learning fundamentals and intelligent applications.
-- **Computer Vision:** Image processing, object detection and video analytics.
-- **Software Development:** Full-stack development, APIs and databases.
-- **Applied Research:** Technical experimentation and engineering problem-solving.
-- **Innovation:** Technology applications in transportation, finance and sustainability.
-
-## 03 / Technical Toolkit
-
-| Category | Technologies |
+| Area | Technologies and Tools |
 |---|---|
-| Programming | Python, Java, C++, SQL |
-| Web Development | HTML, CSS, JavaScript |
-| Backend | Java, Spring Boot |
-| Frontend | React |
-| AI / ML | NumPy, Pandas, Scikit-learn |
+| Programming | Python, Java, C++, C, SQL |
+| Web Development | HTML, CSS, JavaScript, React |
+| Backend Development | Java, Spring Boot |
+| Databases | MySQL, H2 |
+| AI & Machine Learning | NumPy, Pandas, Scikit-learn |
 | Computer Vision | OpenCV, YOLO |
-| Tools | Git, GitHub, VS Code, Google Colab |
+| Development Tools | Git, GitHub, VS Code, Google Colab |
+| Problem Solving | Data Structures & Algorithms |
 
-*These include technologies I am learning and exploring.*
+*This toolkit includes technologies used in project work and technologies currently being studied. Proficiency varies by technology.*
 
-## 04 / Selected Projects
+---
 
-### SAMVED — Smart Traffic & Parking Intelligence
+## Selected Projects
 
-**Domain:** Computer Vision · Intelligent Transportation
+### 01. SAMVED — Smart Traffic & Parking Intelligence
 
-Exploring computer vision for vehicle detection, traffic monitoring and parking analysis.
+**Domain:** Computer Vision · Intelligent Transportation · Smart Cities
 
-**Technology direction:** Python · OpenCV · YOLO
+A smart traffic and parking project exploring the use of computer vision and video analytics to understand vehicle movement and parking conditions.
 
-**Status:** Initial experimentation and development.
+The project explores CCTV-based vehicle analysis, detection and counting, with the broader goal of developing intelligent traffic and parking insights.
 
-### FinGuard AI — Financial Risk Awareness
+**Technical stack:** Python · OpenCV · YOLO · MATLAB
+
+**Engineering focus:**
+- Vehicle detection from video footage.
+- Vehicle counting and traffic analysis.
+- CCTV-based visual analytics.
+- Exploring parking occupancy analysis.
+- Investigating the limitations of detection under dense traffic conditions.
+
+**Project recognition:** Reached the Top 15 stage in the project competition.
+
+**Development direction:** Improving detection reliability, documenting experiments and developing a reproducible implementation.
+
+### 02. FinGuard AI — Financial Risk Awareness
 
 **Domain:** Full-Stack Development · Financial Technology
 
-A financial risk awareness application exploring interactive risk assessment and user-focused software design.
+A financial risk awareness application built around the idea of helping users pause, evaluate and understand potential risks before making decisions.
 
-**Technology:** React · Java · Spring Boot · MySQL
+The project explores a full-stack architecture with an interactive frontend and a Java-based backend.
 
-**Status:** Existing implementation being reviewed and developed further.
+**Technology stack:** React · Vite · Tailwind CSS · Recharts · Java 21 · Spring Boot 3.3 · JWT · MySQL / H2
 
-### RedGuide AI — Career Companion
+**Engineering focus:**
+- Frontend and backend integration.
+- Authentication using JSON Web Tokens.
+- Database-backed application workflows.
+- Interactive financial risk visualisation.
+- A risk index designed on a 0–100 scale.
 
-**Domain:** Artificial Intelligence · Career Technology
+**Development direction:** Refining application functionality, validating the risk assessment logic and improving documentation.
 
-An AI-powered career companion concept designed to help students explore career pathways and learning opportunities.
+### 03. RedGuide AI — AI Career Companion
 
-**Status:** Concept and prototype work.
+**Domain:** Artificial Intelligence · Career Technology · Student Development
 
-### TideLoop — Sustainable Material Tracking
+An AI-powered career companion developed as a project concept for helping students navigate career exploration and skill development.
 
-**Domain:** Sustainability · Digital Platforms
+The idea focuses on making career guidance more accessible through an intelligent, student-oriented experience.
 
-Exploring digital material tracking and circular-economy workflows.
+**Project context:** India Runs.
 
-**Status:** Concept development.
+**Development direction:** Transforming the career companion concept into a functional application with clearly defined features and evaluation criteria.
 
-## 05 / Current Learning
+### 04. RTC Ākhyaan — Disaster Management AI
 
-- [ ] Strengthening Python, Java and C++.
-- [ ] Practising Data Structures and Algorithms.
-- [ ] Learning Machine Learning workflows.
-- [ ] Exploring Computer Vision.
-- [ ] Building complete full-stack applications.
-- [ ] Improving Git and GitHub workflows.
-- [ ] Documenting practical engineering projects.
+**Domain:** Artificial Intelligence · Disaster Management
 
-## 06 / Research Interests
+A disaster-management-focused AI project developed as a presentation and project concept.
 
-- Applied Artificial Intelligence
-- Computer Vision
-- Machine Learning Applications
-- Intelligent Transportation Systems
-- AI-powered Software Systems
-- Sustainable Technology
+The work explored how AI-based approaches could contribute to disaster-related problem-solving.
 
-## 07 / Connect With Me
+**Recognition:** Winner, as reported for the competition.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Madiha_Parkar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/madiha-parkar-146b43412/)
+**Development direction:** Further technical development and implementation of the proposed solution.
 
-[![GitHub](https://img.shields.io/badge/GitHub-madihaparkar8--ui-181717?style=for-the-badge&logo=github)](https://github.com/madihaparkar8-ui)
+### 05. TideLoop — Sustainable Material Tracking
+
+**Domain:** Sustainability · Circular Economy · Digital Platforms
+
+A startup concept exploring a Marine Material Passport and digital tracking of materials to support more transparent material management and circular-economy workflows.
+
+**Development direction:** Exploring the product model, material information architecture and potential technical implementation.
+
+### 06. ReWear — Clothing Exchange Platform
+
+**Domain:** Web Development · Sustainability
+
+A clothing-exchange platform project focused on encouraging reuse through a digital exchange experience.
+
+**Repository:** [ReWear](https://github.com/madihaparkar8-ui/rewear)
+
+**Technology listed in repository:** TypeScript.
 
 ---
 
-*Understanding the fundamentals. Exploring the possibilities. Building the solutions.*
+## Hackathons & Innovation
+
+### Adobe University Hackathon 2026
+
+**Role:** Team Leader
+
+Participated in the Adobe University Hackathon 2026, leading a team through a competitive innovation and project-development environment.
+
+The event had more than 100,000 registrations overall.
+
+### RTC Ākhyaan
+
+**Recognition:** Winner
+
+Worked on an AI-oriented disaster-management project presentation.
+
+### SAMVED — Smart Traffic & Parking
+
+**Recognition:** Top 15 stage
+
+Worked on a smart traffic and parking project exploring computer vision and video analytics.
+
+---
+
+## Research Interests
+
+- Computer Vision and Visual Intelligence
+- Applied Artificial Intelligence
+- Machine Learning Systems
+- Intelligent Transportation
+- AI for Disaster Management
+- Financial Technology and Risk Awareness
+- Sustainable Technology and Circular Economy
+- Human-Centred Intelligent Applications
+
+---
+
+## Current Engineering Roadmap
+
+- Strengthening Python, Java and C++ fundamentals.
+- Improving problem-solving and Data Structures & Algorithms.
+- Developing complete software applications.
+- Building practical machine learning workflows.
+- Exploring object detection and computer vision evaluation.
+- Improving software architecture, testing and debugging.
+- Publishing reproducible projects with proper documentation.
+- Exploring research opportunities in AI and emerging technologies.
+
+---
+
+## Development Philosophy
+
+I believe engineering is more than knowing programming languages or using frameworks.
+
+It is about understanding the problem, choosing appropriate methods, implementing a solution, identifying limitations and continuously improving the result.
+
+I aim to build a portfolio grounded in practical implementation, technical curiosity and meaningful problem-solving.
+
+---
+
+## Connect
+
+- **LinkedIn:** [Madiha Parkar](https://www.linkedin.com/in/madiha-parkar-146b43412/)
+- **GitHub:** [madihaparkar8-ui](https://github.com/madihaparkar8-ui)
+
+*Learn with curiosity. Build with purpose. Engineer with evidence.*
